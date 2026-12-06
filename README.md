@@ -4,9 +4,13 @@ This repository is reserved for signed Qerexa transparency checkpoints.
 
 ## Current status
 
-Sandbox preparation only. No production checkpoint publication is enabled here.
+Sandbox checkpoint publication is enabled daily at 01:17 UTC. No production checkpoint publication is enabled here.
 The sandbox key is software-held, not hardware-backed. Public-key metadata is
 not itself evidence of an approved action or a published checkpoint.
+
+The first checkpoint covers December 5, 2026 UTC and records no eligible completed
+sandbox approvals. Its signature was independently verified, including a negative
+tamper test. An empty-day checkpoint is not an inclusion proof for an approval.
 
 ## What a checkpoint proves
 
